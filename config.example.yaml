@@ -1,0 +1,33 @@
+arxiv:
+  # Keywords: mapped to arXiv all field
+  keywords:
+    - large language model
+    - retrieval augmented generation
+  # Tags: mapped to arXiv categories, e.g. cs.CL / cs.LG / stat.ML
+  tags:
+    - cs.CL
+    - cs.LG
+  # Author names: mapped to arXiv au field
+  authors:
+    - Geoffrey Hinton
+  # Max records pulled each cycle
+  fetch_max_results: 80
+
+llm:
+  # qwen / kimi / glm
+  provider: qwen
+  api_key: "YOUR_LLM_API_KEY"
+  model: "qwen-plus"
+  temperature: 0.2
+  timeout_seconds: 240
+
+feishu:
+  webhook_url: "https://open.feishu.cn/open-apis/bot/v2/hook/xxx"
+  timeout_seconds: 120
+
+runtime:
+  # Fetch cycle in hours
+  interval_hours: 6
+  state_file: "data/seen_papers.json"
+  startup_push_count: 5
+

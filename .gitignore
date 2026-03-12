@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/seen_papers.json
+config.yaml
+config.test*.yaml
